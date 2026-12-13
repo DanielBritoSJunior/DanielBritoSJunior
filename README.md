@@ -25,7 +25,6 @@
 |---|---|---|
 | 📚 **[EditalBot](https://github.com/DanielBritoSJunior/editalbot)** · [demo](https://editalbot.onrender.com) | Assistente de IA que responde dúvidas sobre editais de concurso **citando a página** da fonte. Tem modo agente que monta cronograma de estudos. | Python · LangChain · LangGraph · Chroma · Gemini · FastAPI · Next.js |
 | 🚗 **[Atendente Autoescola](https://github.com/DanielBritoSJunior/atendente-autoescola)** | Atendente virtual estilo WhatsApp que responde só com base nas informações da autoescola e encaminha para a equipe quando não sabe. | Python · Claude API |
-| 📊 **[Machine Learning](https://github.com/DanielBritoSJunior/trabalhoML)** | Modelos de regressão (preço de imóveis) e classificação, com análise exploratória e métricas. | Python · pandas · scikit-learn · Jupyter |
 | ⛈️ **[Clima App](https://github.com/DanielBritoSJunior/Clima-App)** · [demo](https://clima-app-daniel.vercel.app/) | Consulta de clima em tempo real para qualquer cidade, com tratamento de erros. | React · TypeScript · Vite · OpenWeather API |
 | 💼 **[Portfólio](https://github.com/DanielBritoSJunior/portfolio-me)** · [demo](https://portfolio-me-daniel.vercel.app/) | Meu portfólio pessoal, com foco em design, performance e acessibilidade. | React · TypeScript · Tailwind |
 
